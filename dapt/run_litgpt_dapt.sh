@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 
 # Domain-adaptive pretraining with LitGPT
