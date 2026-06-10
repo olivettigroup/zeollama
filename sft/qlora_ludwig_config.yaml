@@ -1,0 +1,55 @@
+model_type: llm
+
+# Replace with the Hugging Face repo or local path for the DAPT-adapted base model.
+base_model: path-or-hf-repo-to-dapt-model
+
+input_features:
+  - name: instruction
+    type: text
+    preprocessing:
+      max_sequence_length: 768
+
+output_features:
+  - name: output
+    type: text
+    preprocessing:
+      max_sequence_length: 768
+
+prompt:
+  template: |-
+    ### Instruction: {instruction}
+
+    ### Response :
+
+quantization:
+  bits: 4
+
+generation:
+  temperature: 0.5
+  max_new_tokens: 768
+
+preprocessing:
+  global_max_sequence_length: 1536
+
+adapter:
+  type: lora
+
+trainer:
+  type: finetune
+  epochs: 3
+  batch_size: 1
+  eval_batch_size: 1
+  enable_gradient_checkpointing: true
+  gradient_accumulation_steps: 16
+  learning_rate: 0.0002
+  optimizer:
+    type: paged_adam
+    params:
+      eps: 1.e-8
+      betas:
+        - 0.9
+        - 0.999
+      weight_decay: 0
+  learning_rate_scheduler:
+    warmup_fraction: 0.03
+    reduce_on_plateau: 0
