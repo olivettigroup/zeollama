@@ -1,4 +1,4 @@
-```text
+
 # Core model training / inference
 torch
 transformers==4.53.2
