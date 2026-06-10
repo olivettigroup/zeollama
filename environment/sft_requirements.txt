@@ -1,0 +1,32 @@
+```text
+# Core model training / inference
+torch
+transformers==4.53.2
+tokenizers==0.21.2
+accelerate==1.7.0
+peft==0.15.2
+bitsandbytes==0.46.1
+safetensors==0.5.3
+sentencepiece==0.2.0
+
+# Ludwig QLoRA training
+ludwig==0.10.1
+datasets==2.19.2
+ray==2.4.0
+deepspeed==0.14.5
+
+# Data handling
+pandas==2.3.1
+numpy==1.26.4
+scikit-learn==1.1.3
+PyYAML==6.0.3
+tqdm==4.67.1
+
+# Evaluation / API scoring
+openai==1.95.0
+evaluate==0.4.5
+
+# Optional notebook support
+ipykernel==6.29.5
+jupyterlab==4.4.2
+
