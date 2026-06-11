@@ -4,7 +4,7 @@
 # This script continues pretraining from a Llama checkpoint on zeolite-domain text.
 #
 # Usage:
-#   bash dapt/run_dapt_50M.sh
+#   bash dapt/run_litgpt_dapt.sh
 #
 # Before running:
 #   1. Install LitGPT
@@ -25,7 +25,7 @@ INITIAL_CHECKPOINT_DIR="checkpoints/meta-llama/Meta-Llama-3-8B-Instruct"
 TRAIN_DATA_DIR="/path/to/custom_texts/train_dir"
 VAL_DATA_DIR="/path/to/custom_texts/val_dir"
 
-OUT_DIR="out/zeolite_dapt_50M_lr1e5"
+OUT_DIR="out/zeolite_dapt"
 
 # -------------------------
 # Training hyperparameters
