@@ -57,4 +57,52 @@ After DAPT, the LitGPT checkpoint can be converted to Hugging Face Transformers 
 Useful resources:
 * LitGPT GitHub repository: https://github.com/Lightning-AI/litgpt
 
+## Convert checkpoint and upload to Hugging Face
 
+After DAPT, the trained LitGPT checkpoint can be converted to Hugging Face format and uploaded to the Hugging Face Hub using:
+
+dapt/upload_hf.sh
+
+Example:
+
+```
+bash dapt/upload_hf.sh \
+  --ckpt out/YOUR_DAPT_RUN/final \
+  --repo YOUR_USERNAME/YOUR_MODEL_REPO
+```
+
+This script:
+
+* reads the LitGPT checkpoint from the specified `--ckpt` directory
+* converts it to Hugging Face format
+* writes the converted model to `out/YOUR_DAPT_RUN/hf` by default
+* shards model weights into safetensors
+* initializes Git LFS tracking
+* creates the Hugging Face model repository if needed
+* pushes the converted model to the Hugging Face Hub
+
+The converted Hugging Face folder typically contains files such as:
+
+* config.json
+* generation_config.json
+* tokenizer.json
+* tokenizer_config.json
+* safetensors model shards
+* model.safetensors.index.json
+
+For a private Hugging Face repository, add:
+
+```
+--private
+```
+
+Optional arguments include:
+
+* --hf-dir: custom local output directory for the converted Hugging Face model
+* --keep-bin: keep the intermediate pytorch_model.bin file
+* --shard-size: safetensors shard size, for example 2GB or 3GB
+* --msg: commit message for the Hugging Face model repository
+
+Do not hard-code Hugging Face tokens in the script. Use `huggingface-cli login` or pass credentials only at runtime if needed.
+
+The exact LitGPT conversion command may vary by LitGPT version.
