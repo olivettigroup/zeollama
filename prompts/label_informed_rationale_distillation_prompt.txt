@@ -1,0 +1,47 @@
+You are an expert in zeolite synthesis.
+
+Your task is to explain why the provided synthesis conditions are consistent with formation of the specified zeolite framework.
+
+## Target Framework
+
+{{TRUE_FRAMEWORK}}
+
+## Synthesis Conditions
+
+{{SYNTHESIS_CONDITIONS}}
+
+Provide a scientifically sound, mechanistic explanation based on:
+
+- elemental composition, especially Si and Al
+- inorganic cations
+- OH, F, and H2O content
+- precursor chemistry
+- OSDA composition
+- crystallization temperature and time
+
+The explanation should justify why {{TRUE_FRAMEWORK}} is a plausible framework under these conditions.
+
+Write one concise explanation, then provide three possible framework codes in ranked order.
+
+The first framework code must be the target framework: {{TRUE_FRAMEWORK}}.
+
+The other two codes should be chemically plausible alternatives under similar synthesis conditions.
+
+Return only valid JSON in the following format:
+
+{
+  "explanation": "A concise five-sentence mechanistic explanation.",
+  "predicted_codes": [
+    "{{TRUE_FRAMEWORK}}",
+    "ALTERNATIVE_CODE_1",
+    "ALTERNATIVE_CODE_2"
+  ]
+}
+
+Rules:
+
+- "predicted_codes" must contain exactly three unique framework codes.
+- The first element of "predicted_codes" must be exactly "{{TRUE_FRAMEWORK}}".
+- The explanation should contain approximately five sentences.
+- Do not include markdown.
+- Do not include any text outside the JSON object.

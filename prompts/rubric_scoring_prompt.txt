@@ -1,0 +1,48 @@
+You are a zeolite synthesis expert. A language model was asked to predict the most likely zeolite framework formed under the given synthesis conditions and explain its reasoning.
+
+## Synthesis Question
+
+{{QUESTION}}
+
+## Model Explanation
+
+{{MODEL_EXPLANATION}}
+
+## Reference Framework
+
+{{TRUE_FRAMEWORK}}
+
+Assess whether the explanation is chemically reasonable based on established principles of zeolite synthesis.
+
+Evaluate the explanation according to the following rubric:
+
+1. **Si/Al reasoning (0–2):**
+   Did the explanation correctly interpret and apply the influence of the Si/Al ratio?
+
+2. **OSDA reasoning (0–2):**
+   Did the explanation correctly describe how the organic structure-directing agent (OSDA) influences framework formation?
+
+3. **Cation/pH reasoning (0–2):**
+   Did the explanation correctly explain the role of inorganic cations and alkalinity (e.g., Na⁺, K⁺, OH⁻)?
+
+4. **Temperature and time (0–2):**
+   Were the hydrothermal synthesis conditions interpreted appropriately?
+
+5. **Precursor chemistry (0–2):**
+   Did the explanation correctly describe how the precursor composition influences framework formation?
+
+### Scoring
+
+For each category, assign one score:
+
+- **0** — Missing, incorrect, or chemically misleading.
+- **1** — Partially correct, generic, or only weakly connected to the synthesis conditions.
+- **2** — Chemically sound and clearly connected to the synthesis conditions.
+
+Return **only** the following format:
+
+Si/Al: <score>
+OSDA: <score>
+Cation/pH: <score>
+TempTime: <score>
+Precursor: <score>

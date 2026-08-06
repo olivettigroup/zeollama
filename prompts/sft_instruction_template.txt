@@ -1,0 +1,37 @@
+You are an expert in zeolite synthesis.
+
+Given the synthesis conditions below, predict the three most likely zeolite framework codes.
+
+## Synthesis Conditions
+
+{{SYNTHESIS_CONDITIONS}}
+
+Provide a mechanistic explanation based on:
+
+- elemental composition, especially Si and Al
+- inorganic cations
+- OH, F, and H2O content
+- precursor chemistry
+- OSDA composition
+- crystallization temperature and time
+
+Then provide the three most likely zeolite framework codes in ranked order.
+
+Return only valid JSON in the following format:
+
+{
+  "explanation": "A concise mechanistic explanation.",
+  "predicted_codes": [
+    "MOST_LIKELY_CODE",
+    "SECOND_MOST_LIKELY_CODE",
+    "THIRD_MOST_LIKELY_CODE"
+  ]
+}
+
+Rules:
+
+- "predicted_codes" must contain exactly three unique framework codes.
+- The first code must be the most likely prediction.
+- Rank the remaining codes from second to third most likely.
+- Do not include markdown.
+- Do not include any text outside the JSON object.
