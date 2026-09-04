@@ -17,6 +17,25 @@ The workflow includes domain-adaptive pretraining (DAPT) on zeolite-domain text 
 * prompts/: prompt templates
 * results/: example figures or outputs
 
+## Model weights
+
+All fine-tuned model checkpoints described in the paper are publicly available on Hugging Face. "CoT FT" indicates supervised fine-tuning on the ZeoSyn-derived chain-of-thought reasoning dataset (the `sft/` stage of this repo).
+
+| Model label | Hugging Face model path | Base model | DAPT corpus | CoT FT |
+|---|---|---|---|---|
+| GPT-5.2 | (closed-source; no weights released) | GPT-5.2 | None | No |
+| Llama-3-8B-Instruct | [meta-llama/Meta-Llama-3-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) | Llama-3-8B-Instruct | None | No |
+| Llama-3-8B-Instruct + CoT FT | [aleynabeste/base_llama_instruct_COT_FT](https://huggingface.co/aleynabeste/base_llama_instruct_COT_FT) | Llama-3-8B-Instruct | None | Yes |
+| Llama-3-8B-Instruct, broad zeolite abstracts DAPT | [aleynabeste/AllClassesAbstracts70Mmodel_LR1e5](https://huggingface.co/aleynabeste/AllClassesAbstracts70Mmodel_LR1e5) | Llama-3-8B-Instruct | Broad zeolite abstracts | No |
+| Llama-3-8B-Instruct, broad zeolite abstracts DAPT + CoT FT | [aleynabeste/AllClassesAbstracts70Mmodel_LR1e5_COT](https://huggingface.co/aleynabeste/AllClassesAbstracts70Mmodel_LR1e5_COT) | Llama-3-8B-Instruct | Broad zeolite abstracts | Yes |
+| Llama-3-8B-Instruct, synthesis abstracts DAPT | [aleynabeste/model_LR1e5v3_synv2V2_step80](https://huggingface.co/aleynabeste/model_LR1e5v3_synv2V2_step80) | Llama-3-8B-Instruct | Synthesis abstracts | No |
+| Llama-3-8B-Instruct, synthesis abstracts DAPT + CoT FT | [aleynabeste/model_LR1e5v3_synv2V2_step80_COT_FT](https://huggingface.co/aleynabeste/model_LR1e5v3_synv2V2_step80_COT_FT) | Llama-3-8B-Instruct | Synthesis abstracts | Yes |
+| Llama-3-8B base, synthesis abstracts DAPT + CoT FT | [aleynabeste/model_LR1e5v3_synv2_base_step80_COT_FT](https://huggingface.co/aleynabeste/model_LR1e5v3_synv2_base_step80_COT_FT) | Llama-3-8B base | Synthesis abstracts | Yes |
+| Llama-3-8B-Instruct, synthesis full-paper DAPT | [aleynabeste/model_LR1e5_fullpaper_longer_120M](https://huggingface.co/aleynabeste/model_LR1e5_fullpaper_longer_120M) | Llama-3-8B-Instruct | Synthesis full papers | No |
+| Llama-3-8B-Instruct, synthesis full-paper DAPT + CoT FT | [aleynabeste/model_LR1e5_fullpaper_longer_120M_COT_FT](https://huggingface.co/aleynabeste/model_LR1e5_fullpaper_longer_120M_COT_FT) | Llama-3-8B-Instruct | Synthesis full papers | Yes |
+
+GPT-5.2 is a closed-source commercial model included for comparison only; no weights are associated with it. See [Evaluation](#evaluation) below for how commercial-model usage (model identifier and generation date) is logged for reproducibility.
+
 ## Environments
 
 DAPT was run using LitGPT. The corresponding environment is documented in:
@@ -100,5 +119,3 @@ The evaluation script computes strict top-1 framework recovery, top-3 framework 
 ## Data
 
 Large raw literature corpora are not redistributed in this repository. Processed example or derived files may be included when allowed by data-sharing and licensing constraints.
-
-
