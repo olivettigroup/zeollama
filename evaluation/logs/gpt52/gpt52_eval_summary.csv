@@ -1,0 +1,2 @@
+SourceFile,total,top1_accuracy,top3_accuracy,num_top1_correct,num_top3_correct
+gpt52_pred_valset_EVAL_scored_useful_rate_clean5_with_preds.csv,356,0.047752808988764,0.1067415730337078,17,38
