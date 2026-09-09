@@ -25,14 +25,14 @@ All fine-tuned model checkpoints described in the paper are publicly available o
 |---|---|---|---|---|
 | GPT-5.2 | (closed-source; no weights released) | GPT-5.2 | None | No |
 | Llama-3-8B-Instruct | [meta-llama/Meta-Llama-3-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) | Llama-3-8B-Instruct | None | No |
-| Llama-3-8B-Instruct + CoT FT | [aleynabeste/base_llama_instruct_COT_FT](https://huggingface.co/aleynabeste/base_llama_instruct_COT_FT) | Llama-3-8B-Instruct | None | Yes |
-| Llama-3-8B-Instruct, broad zeolite abstracts DAPT | [aleynabeste/AllClassesAbstracts70Mmodel_LR1e5](https://huggingface.co/aleynabeste/AllClassesAbstracts70Mmodel_LR1e5) | Llama-3-8B-Instruct | Broad zeolite abstracts | No |
-| Llama-3-8B-Instruct, broad zeolite abstracts DAPT + CoT FT | [aleynabeste/AllClassesAbstracts70Mmodel_LR1e5_COT](https://huggingface.co/aleynabeste/AllClassesAbstracts70Mmodel_LR1e5_COT) | Llama-3-8B-Instruct | Broad zeolite abstracts | Yes |
-| Llama-3-8B-Instruct, synthesis abstracts DAPT | [aleynabeste/model_LR1e5v3_synv2V2_step80](https://huggingface.co/aleynabeste/model_LR1e5v3_synv2V2_step80) | Llama-3-8B-Instruct | Synthesis abstracts | No |
-| Llama-3-8B-Instruct, synthesis abstracts DAPT + CoT FT | [aleynabeste/model_LR1e5v3_synv2V2_step80_COT_FT](https://huggingface.co/aleynabeste/model_LR1e5v3_synv2V2_step80_COT_FT) | Llama-3-8B-Instruct | Synthesis abstracts | Yes |
-| Llama-3-8B base, synthesis abstracts DAPT + CoT FT | [aleynabeste/model_LR1e5v3_synv2_base_step80_COT_FT](https://huggingface.co/aleynabeste/model_LR1e5v3_synv2_base_step80_COT_FT) | Llama-3-8B base | Synthesis abstracts | Yes |
-| Llama-3-8B-Instruct, synthesis full-paper DAPT | [aleynabeste/model_LR1e5_fullpaper_longer_120M](https://huggingface.co/aleynabeste/model_LR1e5_fullpaper_longer_120M) | Llama-3-8B-Instruct | Synthesis full papers | No |
-| Llama-3-8B-Instruct, synthesis full-paper DAPT + CoT FT | [aleynabeste/model_LR1e5_fullpaper_longer_120M_COT_FT](https://huggingface.co/aleynabeste/model_LR1e5_fullpaper_longer_120M_COT_FT) | Llama-3-8B-Instruct | Synthesis full papers | Yes |
+| Llama-3-8B-Instruct + CoT FT | [aleynabeste/zeolite-llama3-8b-instruct-cot-ft-nodapt](https://huggingface.co/aleynabeste/zeolite-llama3-8b-instruct-cot-ft-nodapt) | Llama-3-8B-Instruct | None | Yes |
+| Llama-3-8B-Instruct, broad zeolite abstracts DAPT | [aleynabeste/zeolite-llama3-8b-instruct-dapt-broad](https://huggingface.co/aleynabeste/zeolite-llama3-8b-instruct-dapt-broad) | Llama-3-8B-Instruct | Broad zeolite abstracts | No |
+| Llama-3-8B-Instruct, broad zeolite abstracts DAPT + CoT FT | [aleynabeste/zeolite-llama3-8b-instruct-dapt-cot-ft-broad](https://huggingface.co/aleynabeste/zeolite-llama3-8b-instruct-dapt-cot-ft-broad) | Llama-3-8B-Instruct | Broad zeolite abstracts | Yes |
+| Llama-3-8B-Instruct, synthesis abstracts DAPT | [aleynabeste/zeolite-llama3-8b-instruct-dapt-syn-abs](https://huggingface.co/aleynabeste/zeolite-llama3-8b-instruct-dapt-syn-abs) | Llama-3-8B-Instruct | Synthesis abstracts | No |
+| Llama-3-8B-Instruct, synthesis abstracts DAPT + CoT FT | [aleynabeste/zeolite-llama3-8b-instruct-dapt-cot-ft-syn-abs](https://huggingface.co/aleynabeste/zeolite-llama3-8b-instruct-dapt-cot-ft-syn-abs) | Llama-3-8B-Instruct | Synthesis abstracts | Yes |
+| Llama-3-8B base, synthesis abstracts DAPT + CoT FT | [aleynabeste/zeolite-llama3-8b-base-dapt-cot-ft-syn-abs](https://huggingface.co/aleynabeste/zeolite-llama3-8b-base-dapt-cot-ft-syn-abs) | Llama-3-8B base | Synthesis abstracts | Yes |
+| Llama-3-8B-Instruct, synthesis full-paper DAPT | [aleynabeste/zeolite-llama3-8b-instruct-dapt-syn-full](https://huggingface.co/aleynabeste/zeolite-llama3-8b-instruct-dapt-syn-full) | Llama-3-8B-Instruct | Synthesis full papers | No |
+| Llama-3-8B-Instruct, synthesis full-paper DAPT + CoT FT | [aleynabeste/zeolite-llama3-8b-instruct-dapt-cot-ft-syn-full](https://huggingface.co/aleynabeste/zeolite-llama3-8b-instruct-dapt-cot-ft-syn-full) | Llama-3-8B-Instruct | Synthesis full papers | Yes |
 
 GPT-5.2 is a closed-source commercial model included for comparison only; no weights are associated with it. See [Evaluation](#evaluation) below for how commercial-model usage (model identifier and generation date) is logged for reproducibility.
 
